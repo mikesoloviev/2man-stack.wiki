@@ -12,6 +12,6 @@ The main selection criteria:
 * Ability to scale to an enterprise-level web app
 * Ability to run in the cloud
 
-Database: MySQL
+1. Database: MySQL
 
 Popular, easy to setup locally, supported on all major cloud platforms.
