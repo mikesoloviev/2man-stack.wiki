@@ -4,6 +4,8 @@
 
 The goal of the project: to distill the existing technologies of modern web application development in order to make it possible to start a professional web app project with minimal initial learning and setup efforts on any of the popular desktop OS: Windows, macOS, Linux.
 
+***
+
 ### Stack Parts
 
 The main selection criteria:
@@ -31,6 +33,8 @@ Its combination with the Angular Material UI component library
 brings the simplicity of frontend development to
 the ASP.NET Web Forms level.
 
+***
+
 ### Contents
 
 **[Setup](./Setup)**
@@ -40,7 +44,7 @@ the documentation is scattered over several vendor
 web sites and tutorials. We assembled all needed
 instructions on one place.
 
-**Examples**
+**[Examples](./Examples)**
 
 Examples of the key elements of the stack illustrating
 the simplicity and esthetics of the 2MAN web development.
