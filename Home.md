@@ -10,3 +10,8 @@ The main selection criteria:
 * Cross-platform
 * Easy to start development
 * Ability to scale to an enterprise-level web app
+* Ability to run in the cloud
+
+Database: MySQL
+
+Popular, easy to setup locally, supported on all major cloud platforms.
