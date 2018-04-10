@@ -28,13 +28,15 @@
 
 Open Visual Studio
 
-Create new project:
-  Menu
-    File > New > Project
-  New Project dialog
-    Select Visual C# > .NET Core > ASP.NET Core Web Application
-    Enter name MyWebApp
-    Click OK
+**Create new project**
+* Menu
+  * File > New > Project
+* New Project dialog
+  * Select Visual C# > .NET Core > ASP.NET Core Web Application
+  * Enter name MyWebApp
+  * Click OK
+
+
   New ASP.NET Core Web Application dialog
     Select ASP.NET Core 2.1
     Select Angular
