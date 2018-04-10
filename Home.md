@@ -27,15 +27,15 @@ Moreover you can use MySQL both as relational and NoSQL data store
 The ASP.NET Core Web API is a mature backend platform, 
 with rich libraries, well-performing, and simple to develop.
 The Entity Framework (Microsoft's object-relational mapping
-tool) makes it possible to use database without need to learn
+tool) makes it possible to use database without the need to learn
 database programming.
 
 **Frontend: Angular + Angular Material**
 
-Responsive UI which is also very simple to develop.
+Angualar is a responsive web frontend, which is also very simple to develop.
 Its combination with the Angular Material UI component library 
-brings the simplicity of frontend development to
-the ASP.NET Web Forms level.
+brings the simplicity of frontend development to the level equal to
+the ASP.NET Web Forms.
 
 ***
 
