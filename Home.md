@@ -18,7 +18,8 @@ Popular, easy to setup locally, supported on all major cloud platforms.
 
 **Backend: ASP.NET Core**
 
-Mature, with rich libraries, well-performing, simple to develop.
+The ASP.NET Core Web API is a mature backend platform, 
+with rich libraries, well-performing, and simple to develop.
 
 **Frontend: Angular + Angular Material**
 
