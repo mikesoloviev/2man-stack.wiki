@@ -46,7 +46,7 @@ the ASP.NET Web Forms level.
 Though the initial setup of the stack parts is easy,
 the documentation is scattered over several vendor 
 web sites and tutorials. We assembled all needed
-instructions on one place.
+instructions in one place.
 
 **[Examples](./Examples)**
 
