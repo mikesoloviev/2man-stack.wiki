@@ -20,7 +20,7 @@ The main selection criteria:
 
 Popular, easy to setup locally, supported on all major cloud platforms.
 Moreover you can use MySQL both as relational and NoSQL data store
-(for now we will cover only the former).
+(we will cover only the former for now).
 
 **Backend: ASP.NET Core**
 
