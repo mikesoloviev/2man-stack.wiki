@@ -23,7 +23,7 @@ Popular, easy to setup locally, supported on all major cloud platforms.
 The ASP.NET Core Web API is a mature backend platform, 
 with rich libraries, well-performing, and simple to develop.
 The Entity Framework (Microsoft's object-relational mapping
-tool) makes up possible to use database without need to learn
+tool) makes it possible to use database without need to learn
 database programming.
 
 **Frontend: Angular + Angular Material**
@@ -47,4 +47,4 @@ instructions on one place.
 **[Examples](./Examples)**
 
 Examples of the key elements of the stack illustrating
-the simplicity and esthetics of the 2MAN web development.
+the simplicity and aesthetics of the 2MAN web development.
