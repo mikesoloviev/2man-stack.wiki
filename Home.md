@@ -12,6 +12,17 @@ The main selection criteria:
 * Ability to scale to an enterprise-level web app
 * Ability to run in the cloud
 
-1. Database: MySQL
+**Database: MySQL**
 
 Popular, easy to setup locally, supported on all major cloud platforms.
+
+**Backend: ASP.NET Core**
+
+Mature, with rich libraries, well-performing, simple to develop.
+
+**Frontend: Angular + Angular Material**
+
+Responsive UI which is also very simple to develop.
+Its combination with the Angular Material UI component library 
+brings the simplicity of frontend development to
+the ASP.NET Web Forms level.
