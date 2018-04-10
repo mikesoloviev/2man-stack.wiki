@@ -20,6 +20,9 @@ Popular, easy to setup locally, supported on all major cloud platforms.
 
 The ASP.NET Core Web API is a mature backend platform, 
 with rich libraries, well-performing, and simple to develop.
+The Entity Framework (Microsoft's object-relational mapping
+tool) makes up possible to use database without need to learn
+database programming.
 
 **Frontend: Angular + Angular Material**
 
@@ -27,3 +30,17 @@ Responsive UI which is also very simple to develop.
 Its combination with the Angular Material UI component library 
 brings the simplicity of frontend development to
 the ASP.NET Web Forms level.
+
+### Contents
+
+**[Setup](./Setup)**
+
+Though the initial setup of the stack parts is easy,
+the documentation is scattered over several vendor 
+web sites and tutorials. We assembled all needed
+instructions on one place.
+
+**Examples**
+
+Examples of the key elements of the stack illustrating
+the simplicity and esthetics of the 2MAN web development.
