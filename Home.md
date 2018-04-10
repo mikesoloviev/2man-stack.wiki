@@ -17,6 +17,8 @@ The main selection criteria:
 **Database: MySQL**
 
 Popular, easy to setup locally, supported on all major cloud platforms.
+Moreover you can use MySQL both as relational and NoSQL data store
+(for now we will cover only the former).
 
 **Backend: ASP.NET Core**
 
