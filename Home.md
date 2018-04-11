@@ -41,7 +41,7 @@ the ASP.NET Web Forms.
 
 ### Quick Start
 
-**[Manual Setup](./Manual Setup)**
+**[Manual Setup](./Manual-Setup)**
 
 Though the initial setup of the stack parts is easy,
 the documentation is scattered over several vendor 
