@@ -1,6 +1,6 @@
-# Setup
+# Manual Setup
 
-**Instructions on the initial setup of the stack parts**
+**Instructions on the step-by-step manual initial setup of the stack parts**
 
 ***
 
