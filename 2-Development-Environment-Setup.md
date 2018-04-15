@@ -1,4 +1,4 @@
-# Manual Setup
+# Development Environment Setup
 
 **Instructions on the step-by-step manual initial setup of the stack parts**
 
@@ -71,4 +71,3 @@ Install Angular Material
     npm install --save @angular/material @angular/cdk
     npm install --save @angular/animations
     npm install --save hammerjs
-
