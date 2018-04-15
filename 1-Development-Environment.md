@@ -1,4 +1,4 @@
-# Development Environment Setup
+# Development Environment
 
 **Instructions on the step-by-step manual initial setup of the stack parts**
 
