@@ -46,6 +46,7 @@ still a developer is required to have at least junior-level knowledge
 and skills in the following areas:
 
 * Principles of web app development
+* Visual Studio
 * C#
 * ASP.NET Core
 * TypeScript
