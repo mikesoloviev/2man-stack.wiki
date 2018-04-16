@@ -39,7 +39,7 @@ the ASP.NET Web Forms.
 
 ***
 
-### Software Development Skills
+### Required Software Development Skills
 
 Our aim is to create a tutorial and helper tools for
 developers with junior-level knowledge and skills 
