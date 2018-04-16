@@ -90,9 +90,9 @@ The project setup steps are outlined below.
 The **upgrade** step adds the Angular Materials and
 MySQL libraries to the project.
 
-**[Register](./Register)**
+**[Sign up](./Sign-up)**
 
-The **register** step adds a user registration page
+The **sign up** step adds a user registration page
 and all you need to run it: the web site navigation component,
 the database service to connect to database, and the
 database table definition file to create the database 
@@ -106,7 +106,7 @@ run it on the database connected to the web site.
 Then it maps (scaffolds) the database tables to
 the Entity Framework classes.
 
-**[Login](./Login)**
+**[Sign in](./Sign-in)**
 
 Under development.
 
