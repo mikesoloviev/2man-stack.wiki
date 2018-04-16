@@ -41,9 +41,9 @@ the ASP.NET Web Forms.
 
 ### Required Software Development Skills
 
-Our aim is to create a tutorial and helper tools for
-developers with junior-level knowledge and skills 
-in the following areas:
+Though the goal of the 2MAN Stack is to simplify the web development,
+still a developer is required to have at least junior-level knowledge 
+and skills in the following areas:
 
 * Principles of web app development
 * C#
