@@ -67,31 +67,44 @@ to building all essential parts of a web app.
 
 **[Development Environment](./Development-Environment)**
 
-Under development.
+How to download and install the development tools:
+Visual Studio, .NET Core SDK, MySQL database.
 
 **[Project Creation](./Project-Creation)**
 
-Under development.
+How to create a web app project using Visual Studio
+and its ASP.NET Core/Angular project template.
 
 **[Project Setup Overview](./Project-Setup-Overview)**
 
-Though the initial setup of the stack parts is easy,
-the documentation is scattered over several vendor 
-web sites and tutorials. We assembled all needed
-instructions in one place. We also provided a 2man-tools 
-application to automate the project setup process.
+The 2MAN project setup is required to turn the project
+created using the ASP.NET Core/Angular project template
+into 2MAN Stack project. It can be done manually 
+(by running commands in an OS shell and editing code files) 
+or it can be automated by our **2mantools** console application.
+
+The project setup steps are outlined below.
 
 **[Upgrade](./Upgrade)**
 
-Under development.
+The **upgrade** step adds the Angular Materials and
+MySQL libraries to the project.
 
 **[Register](./Register)**
 
-Under development.
+The **register** step adds a user registration page
+and all you need to run it: the web site navigation component,
+the database service to connect to database, and the
+database table definition file to create the database 
+for the web site and map it to the Entity Framework 
+classes during the **migrate** step.
 
 **[Migrate](./Migrate)**
 
-Under development.
+The **migrate** step takes the SQL script file and
+run it on the database connected to the web site.
+Then it maps (scaffolds) the database tables to
+the Entity Framework classes.
 
 **[Login](./Login)**
 
