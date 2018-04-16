@@ -67,14 +67,42 @@ to building all essential parts of a web app.
 
 **[Development Environment](./Development-Environment)**
 
+Under development.
 
 **[Project Creation](./Project-Creation)**
 
-**[Project Setup Modes](./Project-Setup-Modes)**
+Under development.
+
+**[Project Setup Overview](./Project-Setup-Overview)**
 
 Though the initial setup of the stack parts is easy,
 the documentation is scattered over several vendor 
 web sites and tutorials. We assembled all needed
 instructions in one place. We also provided a 2man-tools 
 application to automate the project setup process.
+
+**[Upgrade](./Upgrade)**
+
+Under development.
+
+**[Register](./Register)**
+
+Under development.
+
+**[Migrate](./Migrate)**
+
+Under development.
+
+**[Login](./Login)**
+
+Under development.
+
+**[Email](./Email)**
+
+Under development.
+
+**[Secure](./Secure)**
+
+Under development.
+
 
