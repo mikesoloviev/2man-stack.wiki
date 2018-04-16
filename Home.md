@@ -92,8 +92,8 @@ MySQL libraries to the project.
 
 **[Seed](./05-Seed)**
 
-The **seed** step adds the database connection string
-to the settings file and then creates an initial (or seed) 
+The **seed** step creates the database service to 
+connect to database and then creates an initial (or seed) 
 SQL script file, which contains the code to create the database 
 for the web site and add the Account table to the database.
 The table will be used in the **sign up** and **sign in** steps.
@@ -103,44 +103,51 @@ The table will be used in the **sign up** and **sign in** steps.
 The **migrate** step takes the SQL script file and
 run it on the database connected to the web site.
 Then it maps (scaffolds) the database tables to
-the Entity Framework classes. Also it create the 
-database service to connect to database, if it
-was not created at a previous migrate steps.
+the Entity Framework classes.
 
-**[Sign up](./07-Sign-up)**
+**[Welcome](./07-Welcome)**
 
-The **sign up** step adds a user registration page
-and all you need to run it: the web site navigation component,
-the database service to connect to database, and the
-database table definition file to create the database 
-for the web site and map it to the Entity Framework 
-classes during the **migrate** step.
+The **welcome** step adds the home page, the
+web site navigation component, and few other
+elements to simplify the client-server interaction.
 
-Now your web site is ready for a test run.
+Now all basic parts of the 2MAN Stack is set up
+and your web site is ready for a test run.
 
 The following steps are optional and needed only
 if you want to add more features to your web site
 and/or publish it to the cloud.
 
-**[Sign in](./08-Sign-in)**
+**[Email](./08-Email)**
+
+How to add the cloud email service to the web site.
+
+**[Encrypt](./09-Encrypt)**
+
+How to add simple, customizable, and free encryption service
+to the web site.
+
+**[Sign up](./10-Sign-up)**
+
+How to add a user registration page to your web site
+(with the encrypted password transmission and 
+the lightweight email confirmation).
+
+**[Sign in](./11-Sign-in)**
 
 How to protect certain pages of your web site
 from unauthorized access.
 
-**[Email](./09-Email)**
+**[Secure](./12-Secure)**
 
-How to add the cloud email service to the web site.
+How to protect sensitive API calls by authorization
+(a simple one, no 3rd party libraries or services required).
 
-**[Secure](./10-Secure)**
-
-How to encrypt passwords and protect sensitive
-API calls by authorization.
-
-**[Deploy](./11-Deploy)**
+**[Deploy](./13-Deploy)**
 
 How to deploy the database to the cloud.
 
-**[Publish](./12-Publish)**
+**[Publish](./14-Publish)**
 
 How to publish the web site to the cloud.
 
