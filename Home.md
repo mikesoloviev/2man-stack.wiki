@@ -90,7 +90,24 @@ The project setup steps are outlined below.
 The **upgrade** step adds the Angular Materials and
 MySQL libraries to the project.
 
-**[Sign up](./05-Sign-up)**
+**[Seed](./05-Seed)**
+
+The **seed** step adds the database connection string
+to the settings file and then creates an initial (or seed) 
+SQL script file, which contains the code to create the database 
+for the web site and add the Account table to the database.
+The table will be used in the **sign up** and **sign in** steps.
+
+**[Migrate](./06-Migrate)**
+
+The **migrate** step takes the SQL script file and
+run it on the database connected to the web site.
+Then it maps (scaffolds) the database tables to
+the Entity Framework classes. Also it create the 
+database service to connect to database, if it
+was not created at a previous migrate steps.
+
+**[Sign up](./07-Sign-up)**
 
 The **sign up** step adds a user registration page
 and all you need to run it: the web site navigation component,
@@ -99,38 +116,31 @@ database table definition file to create the database
 for the web site and map it to the Entity Framework 
 classes during the **migrate** step.
 
-**[Migrate](./06-Migrate)**
-
-The **migrate** step takes the SQL script file and
-run it on the database connected to the web site.
-Then it maps (scaffolds) the database tables to
-the Entity Framework classes. 
-
 Now your web site is ready for a test run.
 
 The following steps are optional and needed only
 if you want to add more features to your web site
 and/or publish it to the cloud.
 
-**[Sign in](./07-Sign-in)**
+**[Sign in](./08-Sign-in)**
 
 How to protect certain pages of your web site
 from unauthorized access.
 
-**[Email](./08-Email)**
+**[Email](./09-Email)**
 
 How to add the cloud email service to the web site.
 
-**[Secure](./09-Secure)**
+**[Secure](./10-Secure)**
 
 How to encrypt passwords and protect sensitive
 API calls by authorization.
 
-**[Deploy](./10-Deploy)**
+**[Deploy](./11-Deploy)**
 
 How to deploy the database to the cloud.
 
-**[Publish](./11-Publish)**
+**[Publish](./12-Publish)**
 
 How to publish the web site to the cloud.
 
