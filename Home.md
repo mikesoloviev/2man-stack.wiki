@@ -32,28 +32,49 @@ database programming.
 
 **Frontend: Angular + Angular Material**
 
-Angualar is a responsive web frontend, which is also very simple to develop.
+Angular is a responsive web frontend, which is also very simple to develop.
 Its combination with the Angular Material UI component library 
 brings the simplicity of frontend development to the level equal to
 the ASP.NET Web Forms.
 
 ***
 
-### Quick Start
+### Software Development Skills
 
-**[Manual Setup](./Manual-Setup)**
+***
+
+Our aim is to create a tutorial and helper tools for
+developers with junior-level knowledge and skills 
+in the following areas:
+
+* Principles of web app development
+* C#
+* ASP.NET Core
+* TypeScript
+* Angular
+* SQL (very basic)
+
+We believe it will be enough to start development,
+quickly gain additional knowledge to progress to
+a mid-scale web app, and enjoy the simplicity and 
+aesthetics of the 2MAN Stack.
+
+### Quick Start - Overview
+
+This Wiki is a quick start guide for a 2MAN Stack
+project: from setting up a development environment 
+to building all essential parts of a web app.
+
+**[Development Environment](./Development-Environment)**
+
+
+**[Project Creation](./Project-Creation)**
+
+**[Project Setup Modes](./Project-Setup-Modes)**
 
 Though the initial setup of the stack parts is easy,
 the documentation is scattered over several vendor 
 web sites and tutorials. We assembled all needed
-instructions in one place.
-
-**[Setup by 2MAN Tools](./Setup-by-2MAN-Tools)**
-
-TODO
-
-**[Examples](./Examples)**
-
-Examples of the key elements of the stack illustrating
-the simplicity and aesthetics of the 2MAN web development.
+instructions in one place. We also provided a 2man-tools 
+application to automate the project setup process.
 
