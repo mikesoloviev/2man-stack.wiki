@@ -41,8 +41,6 @@ the ASP.NET Web Forms.
 
 ### Software Development Skills
 
-***
-
 Our aim is to create a tutorial and helper tools for
 developers with junior-level knowledge and skills 
 in the following areas:
@@ -58,6 +56,8 @@ We believe it will be enough to start development,
 quickly gain additional knowledge to progress to
 a mid-scale web app, and enjoy the simplicity and 
 aesthetics of the 2MAN Stack.
+
+***
 
 ### Quick Start - Overview
 
