@@ -52,8 +52,8 @@ and skills in the following areas:
 * Angular
 * SQL (very basic)
 
-We believe it will be enough to start development,
-quickly gain additional knowledge to progress to
+We believe it should be enough to start development,
+then quickly gain additional knowledge to progress to
 a mid-scale web app, and enjoy the simplicity and 
 aesthetics of the 2MAN Stack.
 
