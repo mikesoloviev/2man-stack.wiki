@@ -65,17 +65,17 @@ This Wiki is a quick start guide for a 2MAN Stack
 project: from setting up a development environment 
 to building all essential parts of a web app.
 
-**[Development Environment](./Development-Environment)**
+**[Development Environment](./01-Development-Environment)**
 
 How to download and install the development tools:
 Visual Studio, .NET Core SDK, MySQL database.
 
-**[Project Creation](./Project-Creation)**
+**[Project Creation](./02-Project-Creation)**
 
 How to create a web app project using Visual Studio
 and its ASP.NET Core/Angular project template.
 
-**[Project Setup Overview](./Project-Setup-Overview)**
+**[Project Setup Overview](./03-Project-Setup-Overview)**
 
 The 2MAN project setup is required to turn the project
 created using the ASP.NET Core/Angular project template
@@ -85,12 +85,12 @@ or it can be automated by our **2mantools** console application.
 
 The project setup steps are outlined below.
 
-**[Upgrade](./Upgrade)**
+**[Upgrade](./04-Upgrade)**
 
 The **upgrade** step adds the Angular Materials and
 MySQL libraries to the project.
 
-**[Sign up](./Sign-up)**
+**[Sign up](./05-Sign-up)**
 
 The **sign up** step adds a user registration page
 and all you need to run it: the web site navigation component,
@@ -99,23 +99,38 @@ database table definition file to create the database
 for the web site and map it to the Entity Framework 
 classes during the **migrate** step.
 
-**[Migrate](./Migrate)**
+**[Migrate](./06-Migrate)**
 
 The **migrate** step takes the SQL script file and
 run it on the database connected to the web site.
 Then it maps (scaffolds) the database tables to
-the Entity Framework classes.
+the Entity Framework classes. 
 
-**[Sign in](./Sign-in)**
+Now your web site is ready for a test run.
 
-Under development.
+The following steps are optional and needed only
+if you want to add more features to your web site
+and/or publish it to the cloud.
 
-**[Email](./Email)**
+**[Sign in](./07-Sign-in)**
 
-Under development.
+How to protect certain pages of your web site
+from unauthorized access.
 
-**[Secure](./Secure)**
+**[Email](./08-Email)**
 
-Under development.
+How to add the cloud email service to the web site.
 
+**[Secure](./09-Secure)**
+
+How to encrypt passwords and protect sensitive
+API calls by authorization.
+
+**[Deploy](./10-Deploy)**
+
+How to deploy the database to the cloud.
+
+**[Publish](./11-Publish)**
+
+How to publish the web site to the cloud.
 
