@@ -51,7 +51,9 @@ and skills in the following areas:
 * ASP.NET Core
 * TypeScript
 * Angular
-* SQL (very basic)
+* HTML
+* CSS
+* SQL
 
 We believe it should be enough to start development,
 then quickly gain additional knowledge to progress to
