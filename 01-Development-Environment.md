@@ -17,5 +17,5 @@
 * Choose _Recommended Download: MySQL Installer_
 * Download and run _MySQL Installer_
 * When prompted enter the password for the root user
-  * We use _mapleace_ for our examples, use it or you have to change it in the database connection string
+  * We use _mapleace_ for our examples, if you don't want to use then you have to change it to your password in the database connection string
 
