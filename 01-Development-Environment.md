@@ -20,3 +20,9 @@
   * We use _mapleace_ for our examples, if you don't want to use then you have to change it to your password in the database connection string
 * When MySQL installed you have to add the path to the MySQL Shell to the _PATH_ variable 
   * If you are using Windows Open Window Settings, e.g. by pressing &#x2756;**I**
+  * Search for: _Environment Variables_
+  * Select from the search result: _Edit environment variables for your account_
+  * In _Environment Variables_ dialog select _Path_ and click _Edit_
+  * In _Edit environment variable dialog_ click _New_ and enter the path to MySQL Shell 
+    * It should be like this: _C:\Program Files\MySQL\MySQL Shell 1.0\bin_
+  * Click _OK_
