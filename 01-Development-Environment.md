@@ -17,7 +17,8 @@
 * Choose _Recommended Download: MySQL Installer_
 * Download and run _MySQL Installer_
 * When prompted enter the password for the root user
-  * We use _mapleace_ for our examples, if you don't want to use then you have to change it to your password in the database connection string
+  * We use _mapleace_ for our examples
+  * If you want to use a password of your choice don't forget to edit the database connection string in _appsettings.Development.json_
 * When MySQL installed you have to add the path to the MySQL Shell to the _PATH_ variable 
   * If you are using Windows 10 open _Window Settings_, e.g. by pressing &#x2756;**I**
   * Search for: _Environment Variables_
