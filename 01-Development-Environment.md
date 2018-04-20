@@ -28,7 +28,7 @@ you have to add the path to the MySQL Shell to the _PATH_ variable.
 
 If you are using Windows:
 
-* Open _Window Settings_, e.g. by pressing the key combination: &#x2756; **I**
+* Open _Window Settings_, e. g. by pressing the key combination: &#x2756; **I**
 * Search for: _Environment Variables_
 * Select from the search result: _Edit environment variables for your account_
 * In _Environment Variables_ dialog select _Path_ and click _Edit_
