@@ -16,7 +16,7 @@
 * Go to the [Download MySQL Community Server](https://dev.mysql.com/downloads/mysql/) page
 * Choose _Recommended Download: MySQL Installer_
 * Download and run _MySQL Installer_
-* When prompted enter the password for the root user
+* When prompted enter the password for the _root_ user
   * We use _mapleace_ for our examples
   * If you want to use a password of your choice don't forget to edit the database connection string in _appsettings.Development.json_
 
