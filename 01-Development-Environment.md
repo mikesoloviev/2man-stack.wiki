@@ -32,6 +32,6 @@ If you are using Windows:
 * Search for: _Environment Variables_
 * Select from the search result: _Edit environment variables for your account_
 * In _Environment Variables_ dialog select _Path_ and click _Edit_
-* In _Edit environment variable dialog_ click _New_ and enter the path to MySQL Shell 
+* In _Edit environment variable_ dialog click _New_ and enter the path to MySQL Shell 
   * It should be like this: _C:\Program Files\MySQL\MySQL Shell 1.0\bin_
 * Click _OK_
