@@ -90,7 +90,7 @@ The project setup steps are outlined below.
 
 **[Upgrade](./04-Upgrade)**
 
-The **upgrade** step adds the Angular Materials and
+The **upgrade** step adds the Angular Material and
 MySQL libraries to the project.
 
 **[Seed](./05-Seed)**
